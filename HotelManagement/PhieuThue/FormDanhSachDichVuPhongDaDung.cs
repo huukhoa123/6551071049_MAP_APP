@@ -142,7 +142,6 @@ namespace
             CancelButton = btnThoat;  
  
             Load += FormDanhSachDichVuPhongDaDung_Load;  
-            btnThemDV.Click += btnThemDV_Click;
         }  
  
         

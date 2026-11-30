@@ -42,15 +42,14 @@ namespace
  .Empty;  
  
         
- public  
- FormDanhSachChiTietTienNghi
- ()  
-        
- {  
-            
- InitializeComponent();  
-        
- }  
+        public FormDanhSachChiTietTienNghi()
+        {
+            InitializeComponent();
+            Load += FormDanhSachChiTietTienNghi_Load;
+            dtgDanhSachTienNghiTheoLoaiPhong.CellClick += dtgDanhSachTienNghiTheoLoaiPhong_CellClick;
+            btnCapNhat.Click += btnCapNhat_Click;
+            btnThoat.Click += btnThoat_Click;
+        }  
  
         
  public  
