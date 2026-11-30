@@ -130,36 +130,20 @@ namespace
  ; }  
  
         
- public  
- FormDanhSachDichVuPhongDaDung
- ()  
-        
- {  
-            
- InitializeComponent
- ();  
+        public FormDanhSachDichVuPhongDaDung()  
+        {  
+            InitializeComponent();  
  
-            
- StartPosition = FormStartPosition.CenterParent;  
-            
- FormBorderStyle = FormBorderStyle.FixedDialog;  
-            
- MaximizeBox = 
- false
- ;  
-            
- MinimizeBox = 
- false
- ;  
-            
- AcceptButton = btnThoat;  
-            
- CancelButton = btnThoat;  
+            StartPosition = FormStartPosition.CenterParent;  
+            FormBorderStyle = FormBorderStyle.FixedDialog;  
+            MaximizeBox = false;  
+            MinimizeBox = false;  
+            AcceptButton = btnThoat;  
+            CancelButton = btnThoat;  
  
-            
- Load += FormDanhSachDichVuPhongDaDung_Load;  
-        
- }  
+            Load += FormDanhSachDichVuPhongDaDung_Load;  
+            btnThemDV.Click += btnThemDV_Click;
+        }  
  
         
  private  

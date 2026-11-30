@@ -32,26 +32,21 @@ namespace HotelManagement.PhieuThue
  public string? MaPhieuThue { get; set; }  
  
         
- public FormChiTietPhieuThue()  
-        
- {  
-            
- InitializeComponent();  
+        public FormChiTietPhieuThue()  
+        {  
+            InitializeComponent();  
  
-            
- StartPosition = FormStartPosition.CenterParent;  
-            
- FormBorderStyle = FormBorderStyle.FixedDialog;  
-            
- MaximizeBox = false;  
-            
- MinimizeBox = false;  
-            
- AcceptButton = btnThoat;  
-            
- CancelButton = btnThoat;  
-        
- }  
+            StartPosition = FormStartPosition.CenterParent;  
+            FormBorderStyle = FormBorderStyle.FixedDialog;  
+            MaximizeBox = false;  
+            MinimizeBox = false;  
+            AcceptButton = btnThoat;  
+            CancelButton = btnThoat;  
+
+            Load += FormChiTietPhieuThue_Load;
+            btnThoat.Click += btnThoat_Click;
+            dtgDanhSachCTPT.CellClick += dtgDanhSachCTPT_CellClick;
+        }  
  
         
  private void FormChiTietPhieuThue_Load(object sender, EventArgs e)  
